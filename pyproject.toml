@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "udev-cli"
+version = "0.1.0"
+description = "Print, filter, and react to udev events as JSON"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.9"
+authors = [
+    { name = "readwithai" },
+]
+dependencies = [
+    "pyudev>=0.22",
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Topic :: System :: Hardware",
+]
+
+[project.scripts]
+udev-cli = "udev_cli.main:main"
+
+[project.urls]
+Homepage = "https://github.com/readwithai/udev-cli"
